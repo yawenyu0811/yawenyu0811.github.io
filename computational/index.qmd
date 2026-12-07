@@ -1,0 +1,12 @@
+---
+title: "Computational Research"
+---
+
+## Research Projects
+
+- Multimodal Sensor Data Processing
+- Automated Data Quality Assessment
+- Synthetic IMU Data Generation
+- Smooth Pursuit Analysis
+- Wearable EMG-Based Motor Event Detection
+- EEG Signal Analysis

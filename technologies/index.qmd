@@ -1,0 +1,14 @@
+---
+title: "Technologies"
+---
+
+## Technical Capabilities
+
+- Optical motion capture
+- Wearable and inertial sensing
+- Electromyography
+- Eye tracking
+- Force platforms
+- Neurophysiological sensing
+- Virtual and extended reality
+- Multimodal system integration
