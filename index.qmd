@@ -1,7 +1,31 @@
 ---
-title: "portfolio"
+title: "Human Performance & Sensing Technologies"
+title-block-banner: false
+page-layout: full
+toc: false
 ---
 
-This is a Quarto website.
+::: {.hero-section}
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+::: {.hero-eyebrow}
+PERSONAL RESEARCH PORTFOLIO
+:::
+
+# Human Performance & Sensing Technologies
+
+::: {.hero-tagline}
+Measuring Function. Understanding Adaptation. Advancing Technology.
+:::
+
+::: {.hero-disciplines}
+Human Science · Biomedical Sensing · Technology R&D · Computational Analysis
+:::
+
+::: {.hero-description}
+Investigating how humans perceive, move, and adapt within complex environments through multimodal sensing, biomedical instrumentation, computational analysis, and human-centered technology development.
+:::
+
+[Explore Research](research/index.qmd){.btn .btn-primary}
+[Technology Development](development/index.qmd){.btn .btn-outline-light}
+
+:::
