@@ -105,3 +105,85 @@ body:has(.hero-section) #title-block-header {
     font-size: 1.15rem;
   }
 }
+
+/* ========================================
+   PUBLICATIONS PAGE
+   ======================================== */
+
+.publication-card {
+  background-color: var(--portfolio-surface, #132131);
+  border: 1px solid #263746;
+  border-left: 3px solid #5eead4;
+  border-radius: 6px;
+  padding: 20px 24px;
+  margin-bottom: 20px;
+  transition: border-color 0.2s ease,
+              background-color 0.2s ease;
+}
+
+.publication-card:hover {
+  background-color: #172838;
+  border-color: #5eead4;
+}
+
+.publication-card h4 {
+  font-size: 1.12rem;
+  font-weight: 600;
+  line-height: 1.5;
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.publication-card h4 a {
+  color: #f1f5f9;
+  text-decoration: none;
+}
+
+.publication-card h4 a:hover {
+  color: #5eead4;
+}
+
+.publication-card p {
+  color: #aab9c9;
+  font-size: 0.95rem;
+  margin-bottom: 8px;
+  line-height: 1.6;
+}
+
+/* Highlight author name */
+
+.publication-card strong {
+  color: #5eead4;
+  font-weight: 700;
+}
+
+/* Research topic tags */
+
+.publication-tags {
+  margin-top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.research-tag {
+  display: inline-block;
+  background-color: rgba(94, 234, 212, 0.08);
+  border: 1px solid rgba(94, 234, 212, 0.25);
+  color: #94e2da;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  padding: 4px 9px;
+}
+
+/* Responsive publication cards */
+
+@media (max-width: 768px) {
+  .publication-card {
+    padding: 16px;
+  }
+
+  .publication-card h4 {
+    font-size: 1rem;
+  }
+}

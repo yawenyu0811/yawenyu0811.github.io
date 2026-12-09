@@ -1,9 +1,315 @@
 ---
 title: "Publications & Presentations"
+page-layout: full
+toc: true
+toc-title: "On this page"
 ---
 
-## Peer-Reviewed Publications
+::: {.hero-eyebrow}
+SCIENTIFIC CONTRIBUTIONS
+:::
 
-## Conference Proceedings
+My published research examines human function across perceptual, motor, physiological, and environmental domains, with particular emphasis on multisensory integration, postural control, biomechanics, and perception-action coupling.
 
-## Scientific Presentations
+[Google Scholar Profile](https://scholar.google.com/citations?user=o1W6yYYAAAAJ&hl=en){.btn .btn-outline-light}
+
+## Peer-Reviewed Journal Articles
+
+### 2021
+
+::: {.publication-card}
+
+#### [Developmental traits of impulse control behavior in school children under controlled attention, motor function, and perception](https://pubmed.ncbi.nlm.nih.gov/34682188/)
+
+Chen, H. Y., Meng, L. F., **Yu, Y.**, Chen, C. C., Hung, L. Y., Lin, S. C., & Chi, H. J.
+
+*Children, 8*(10), 922.
+
+::: {.publication-tags}
+[Motor Control]{.research-tag} [Developmental Science]{.research-tag} [Human Performance]{.research-tag}
+:::
+
+:::
+
+### 2020
+
+::: {.publication-card}
+
+#### [Influence of visual dependence on inter-segmental coordination during upright stance in cerebral palsy](https://pubmed.ncbi.nlm.nih.gov/31063037/)
+
+**Yu, Y.**, Tucker, C. A., Lauer, R. T., & Keshner, E. A.
+
+*Journal of Motor Behavior, 52*(3), 249–261.
+
+::: {.publication-tags}
+[Multisensory Integration]{.research-tag} [Clinical Biomechanics]{.research-tag} [Postural Control]{.research-tag}
+:::
+
+:::
+
+### 2018
+
+::: {.publication-card}
+
+#### [Visual dependence affects postural sway responses to continuous visual field motion in individuals with cerebral palsy](https://pubmed.ncbi.nlm.nih.gov/29341797/)
+
+**Yu, Y.**, Lauer, R. T., Tucker, C. A., Thompson, E. D., & Keshner, E. A.
+
+*Developmental Neurorehabilitation, 21*(8), 531–541.
+
+::: {.publication-tags}
+[Visual-Vestibular Integration]{.research-tag} [Postural Control]{.research-tag} [Virtual Reality]{.research-tag}
+:::
+
+:::
+
+### 2014
+
+::: {.publication-card}
+
+#### [Factor analysis of the contextual fine motor questionnaire in children](https://pubmed.ncbi.nlm.nih.gov/24374604/)
+
+Lin, C. K., Meng, L. F., **Yu, Y.**, Chen, C. K., & Li, K. H.
+
+*Research in Developmental Disabilities, 35*(2), 512–519.
+
+::: {.publication-tags}
+[Measurement Science]{.research-tag} [Factor Analysis]{.research-tag} [Functional Assessment]{.research-tag}
+:::
+
+:::
+
+### 2013
+
+::: {.publication-card}
+
+#### [A perspective on human movement variability with applications in infancy motor development](doi://10.1123/krj.2.1.93)
+
+Stergiou, N., **Yu, Y.**, & Kyvelidou, A.
+
+*Kinesiology Review, 2*(1), 93–102.
+
+::: {.publication-tags}
+[Movement Variability]{.research-tag} [Motor Development]{.research-tag} [Motor Control]{.research-tag}
+:::
+
+:::
+
+::: {.publication-card}
+
+#### [Standing body sway in women with and without morning sickness in pregnancy](https://pubmed.ncbi.nlm.nih.gov/22824679/)
+
+**Yu, Y.**, Chung, H. C., Hemingway, L., & Stoffregen, T. A.
+
+*Gait & Posture, 37*(1), 103–107.
+
+::: {.publication-tags}
+[Postural Control]{.research-tag} [Motion Sickness]{.research-tag} [Human Physiology]{.research-tag}
+:::
+
+:::
+
+### 2012
+
+::: {.publication-card}
+
+#### [Postural and locomotor contributions to affordance perception](https://pubmed.ncbi.nlm.nih.gov/22934630/)
+
+**Yu, Y.**, & Stoffregen, T. A.
+
+*Journal of Motor Behavior, 44*(5), 305–311.
+
+::: {.publication-tags}
+[Affordance Perception]{.research-tag} [Perception-Action Coupling]{.research-tag} [Locomotion]{.research-tag}
+:::
+
+:::
+
+### 2011
+
+::: {.publication-card}
+
+#### [Influences of head and torso movement before and during affordance perception](https://pubmed.ncbi.nlm.nih.gov/21218321/)
+
+**Yu, Y.**, Bardy, B. G., & Stoffregen, T. A.
+
+*Journal of Motor Behavior, 43*(1), 45–54.
+
+::: {.publication-tags}
+[Affordance Perception]{.research-tag} [Movement Coordination]{.research-tag} [Perception-Action Coupling]{.research-tag}
+:::
+
+:::
+
+::: {.publication-card}
+
+#### [Standing posture on land and at sea](https://doi.org/10.1080/10407413.2011.539102)
+
+Stoffregen, T. A., Villard, S., Chen, F. C., & **Yu, Y.**
+
+*Ecological Psychology, 23*, 19–36.
+
+::: {.publication-tags}
+[Postural Dynamics]{.research-tag} [Environmental Adaptation]{.research-tag} [Field Research]{.research-tag}
+:::
+
+:::
+
+### 2010
+
+::: {.publication-card}
+
+#### [Visual vigilance performance and standing posture at sea](https://pubmed.ncbi.nlm.nih.gov/20377140/)
+
+**Yu, Y.**, Yank, J. R., Katsumata, Y., Villard, S., Kennedy, R. S., & Stoffregen, T. A.
+
+*Aviation, Space, and Environmental Medicine, 81*(4), 375–382.
+
+::: {.publication-tags}
+[Visual Vigilance]{.research-tag} [Postural Control]{.research-tag} [Human Factors]{.research-tag}
+:::
+
+:::
+
+::: {.publication-card}
+
+#### [Postural activity and visual vigilance performance during rough seas](https://pubmed.ncbi.nlm.nih.gov/20824990/)
+
+**Yu, Y.**, Yank, J. R., Villard, S., & Stoffregen, T. A.
+
+*Aviation, Space, and Environmental Medicine, 81*(9), 843–849.
+
+::: {.publication-tags}
+[Human Performance]{.research-tag} [Environmental Adaptation]{.research-tag} [Field Research]{.research-tag}
+:::
+
+:::
+
+### 2009
+
+::: {.publication-card}
+
+#### [Body sway at sea for two visual tasks and three stance widths](https://pubmed.ncbi.nlm.nih.gov/20027851/)
+
+Stoffregen, T. A., Villard, S., & **Yu, Y.**
+
+*Aviation, Space, and Environmental Medicine, 80*(12), 1039–1043.
+
+::: {.publication-tags}
+[Postural Control]{.research-tag} [Visual Tasks]{.research-tag} [Environmental Constraints]{.research-tag}
+:::
+
+:::
+
+::: {.publication-card}
+
+#### [Stance width and angle at sea: Effects of sea state and body orientation](https://pubmed.ncbi.nlm.nih.gov/19817235/)
+
+Stoffregen, T. A., Chen, F. C., **Yu, Y.**, & Villard, S.
+
+*Aviation, Space, and Environmental Medicine, 80*(10), 845–849.
+
+::: {.publication-tags}
+[Human-Environment Interaction]{.research-tag} [Postural Adaptation]{.research-tag} [Biomechanics]{.research-tag}
+:::
+
+:::
+
+## Conference Proceedings, Abstracts & Presentations
+
+### 2020
+
+::: {.publication-card}
+
+#### [Vestibular and oculomotor functions in adults with spastic cerebral palsy: A feasibility study](https://studio.m-anage.com/apta/csm2020/meetingapp.cgi/Paper/25783)
+
+**Yu, Y.**, & Keshner, E. A.
+
+2020 Combined Sections Meeting (CSM).
+
+::: {.publication-tags}
+[Vestibular Function]{.research-tag} [Oculomotor Function]{.research-tag} [Clinical Research]{.research-tag}
+:::
+
+:::
+
+### 2018
+
+::: {.publication-card}
+
+#### [Effect of visual field motion on vestibulo-myogenic response during upright stance: A pilot study](https://www.frontiersin.org/10.3389%2Fconf.fnhum.2018.227.00086/event_abstract)
+
+**Yu, Y.**, & Keshner, E. A.
+
+*Frontiers in Human Neuroscience*. Conference abstract.
+
+::: {.publication-tags}
+[VEMP]{.research-tag} [Vestibular Electrophysiology]{.research-tag} [Multimodal Sensing]{.research-tag} [Virtual Reality]{.research-tag}
+:::
+
+:::
+
+### 2016
+
+::: {.publication-card}
+
+#### [Postural stabilization in cerebral palsy adults in response to combined support surface tilt and visual field motion](doi://10.1016/j.neucli.2016.09.068)
+
+Keshner, E. A., **Yu, Y.**, Lauer, R. T., & Tucker, C. A.
+
+*Neurophysiologie Clinique / Clinical Neurophysiology, 46*(4–5), 264–265.
+
+::: {.publication-tags}
+[Multisensory Integration]{.research-tag} [Postural Control]{.research-tag} [Clinical Biomechanics]{.research-tag}
+:::
+
+:::
+
+### 2015
+
+::: {.publication-card}
+
+#### [Subtle velocity dependent postural reorganization in the virtual environment](https://ieeexplore.ieee.org/document/7358625/)
+
+**Yu, Y.**, Snell, S., Keshner, E. A., & Lauer, R. T.
+
+2015 International Conference on Virtual Rehabilitation (ICVR), 154–155.
+
+::: {.publication-tags}
+[Virtual Reality]{.research-tag} [Sensorimotor Adaptation]{.research-tag} [Postural Dynamics]{.research-tag}
+:::
+
+:::
+
+### 2012
+
+::: {.publication-card}
+
+#### [Sitting postural sway enhances reaching in infancy](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=o1W6yYYAAAAJ&citation_for_view=o1W6yYYAAAAJ:eQOLeE2rZwMC)
+
+**Yu, Y.**, Haworth, J., Harbourne, R. T., & Stergiou, N.
+
+*Journal of Sport & Exercise Psychology, 34*, S194.
+
+::: {.publication-tags}
+[Motor Development]{.research-tag} [Postural Control]{.research-tag} [Movement Coordination]{.research-tag}
+:::
+
+:::
+
+### 2010
+
+::: {.publication-card}
+
+#### [Influence of active locomotion on perception of an affordance for wheelchair locomotion](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=o1W6yYYAAAAJ&citation_for_view=o1W6yYYAAAAJ:8k81kl-MbHgC)
+
+**Yu, Y. W.**, Bardy, B. G., & Stoffregen, T. A.
+
+*Journal of Sport & Exercise Psychology, 32*, S23.
+
+::: {.publication-tags}
+[Affordance Perception]{.research-tag} [Locomotion]{.research-tag} [Assistive Technology]{.research-tag}
+:::
+
+:::
+
